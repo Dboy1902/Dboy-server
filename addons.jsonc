@@ -1,0 +1,188 @@
+/* 
+     888888b.  88888888b.  .d88888b. 888     d8P  
+     888   88b 888    .88 d88P" "Y88b 888   d8P   
+     888    88.888    Y8  888     888  888  d8P    
+     888    8K.88888888K  888     888  888d88K     
+     888    88.888    Y88.888     888    888   
+     888    88 888     88.888     888    888   
+     888   d8  888     88.88b. .d88P     888 
+     8888888"  88888888p.  "Y88888P"     888            
+*/
+
+
+
+{
+	"serverfolder": "Dboymod",
+	"files": [
+		{
+			"url": "http://171.80.1.110:7781/content.cbpak",
+			"export": "content.cbpak",
+			"hash": "bdfeb01b249bb074a2c7c371a21d15c0"
+		}
+	],
+	"weapons": [
+		{
+			"id": 60,
+			"filename": "addons/Dboymod/GFX/AK12_Viewmodel.b3d",
+			"type": 1,
+			"attachid": 61,
+			"offsetx": -0.0025,
+			"offsety": 0.0002,
+			"offsetz": -0.010,
+			"offsetpitch": 0,
+			"offsetyaw": 0,
+			"offsetroll": 0,
+			"scale": 0.005,
+			"muzzleflashscale": 0.01,
+			"muzzleflashyaw": 8.0,
+			"recoil": 2.8,
+			"spread": 2.0,
+			"shootrate": 0.1,
+			"recoilseed": 420,
+			"damage": 2.8,
+			"maxammo": 31,
+			"maxclipammo": 120,
+			"reloadtime": 6,
+			"shootsound": "addons/Dboymod/sfx/shoot.ogg",
+			"reloadsound": "addons/Dboymod/sfx/reload.ogg",
+			"deploysound": "addons/Dboymod/sfx/deploy.ogg",
+			"sightoffsetx": -0.00943,
+			"sightoffsety": 0.0018,
+			"isviewmodel": false,
+			"animations": [
+				{
+					"id": 1,
+					"start": 34,
+					"end": 34,
+					"speed": 0.5
+				},
+				{
+					"id": 2,
+					"start": 1,
+					"end": 33,
+					"speed": 0.9
+				},
+				{
+					"id": 3,
+					"start": 143,
+					"end": 160,
+					"speed": 0.6
+				},
+				{
+					"id": 4,
+					"start": 204,
+					"end": 204,
+					"speed": 1.0
+				},
+				{
+					"id": 5,
+					"start": 35,
+					"end": 142,
+					"speed": 0.6
+				},
+				{
+					"id": 6,
+					"start": 161,
+					"end": 161,
+					"speed": 1.0
+				},
+				{
+					"id": 7,
+					"start": 1,
+					"end": 33,
+					"speed": -1.0
+				},
+				{
+					"id": 8,
+					"start": 1,
+					"end": 1,
+					"speed": 0.5
+				}
+			],
+			"itemid": 305,
+			"itemname": "AK12",
+			"itemworldmodel": "addons/Dboymod/GFX/AK12_Worldmodel.b3d",
+			"itemicon": "addons/Dboymod/GFX/INVak12.png",
+			"itemscale": 0.008,
+			"itempicksound": 1
+		}
+	],
+	"items": [
+		{
+			"id": 305,
+			"name": "AK12",
+			"worldmodel": "addons/Dboymod/GFX/AK12_Worldmodel.b3d",
+			"icon": "addons/Dboymod/GFX/INVak12.png",
+			"scale": 0.008,
+			"picksound": 1
+		}
+	],
+	"attaches": [
+		{
+			"id": 61,
+			"filename": "addons/Dboymod/GFX/AK12_Worldmodel.b3d",
+			"presets": [
+				{
+					"id": 1, //DD
+					"bone": "Bip01_R_Hand",
+					"offsetx": -4.0,  //0.35
+					"offsety": 6.5, //-0.87
+					"offsetz": -2.0,     //0
+					"scale": 0.5,
+					"variety": 0,
+					"offsetpitch": -61.0,
+			        "offsetyaw": 180.0,
+			        "offsetroll": 90.0
+			    },
+				{
+					"id": 16, //GOC
+					"bone": "Bip01_R_Hand",
+					"offsetx": -13.464,   //Y -4.0
+					"offsety": -0.942,   //X
+					"offsetz": 1.046,   //Z
+					"scale": 0.54,
+					"variety": 0,
+					"offsetpitch": 5.288, //上下圆周
+			        "offsetyaw": 86.162,
+			        "offsetroll": 159.470
+			    },
+				{
+					"id": 10,  //MTF
+					"bone": "hand_R",
+					"offsetx": -0.178,  //Z
+					"offsety": 1.15, //Y
+					"offsetz": 0.084,     //X
+					"scale": 0.054,
+					"variety": 0,
+					"offsetpitch": -72.62,
+			        "offsetyaw": 99.8, //上下
+			        "offsetroll": 95.8
+			    },
+				{
+			     	"id": 11,  //ci
+					"bone": "LArmHand",
+					"offsetx": -0.8,  //Y
+					"offsety": 0.7,   //X
+					"offsetz": 0.04,  //Z
+					"scale": 0.05,   //大小
+					"variety": 0,
+					"offsetpitch": 180.0,
+			        "offsetyaw": 90.0,
+			        "offsetroll": 0.0
+			    },
+				{
+					"id": 9,  //傻逼保安
+					"bone": "Hand.R",
+					"offsetx": -0.036,  //0.35
+					"offsety": 1.286, //-0.87
+					"offsetz": 0.204,     //0
+					"scale": 0.055,
+					"variety": 0,
+					"offsetpitch": -83.268,
+			        "offsetyaw": -19.953,
+			        "offsetroll": -120.396
+			    }
+			]
+		}
+	]
+}
